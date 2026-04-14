@@ -1,8 +1,8 @@
 import './App.css'
 import { useEffect, useState } from 'react' 
-import Formulario from './componetes/Formulario'
-import Login from './componetes/Login'
-import Home from './componetes/Home'
+import Formulario from './componetes/Formulario/Formulario'
+import Login from './componetes/Login/Login'
+import Home from './componetes/Home/Home'
 import { Routes, Route } from 'react-router-dom'
 function App() {
 
